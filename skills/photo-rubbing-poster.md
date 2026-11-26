@@ -9,10 +9,10 @@
 | 输出 | 一张独立竖版海报；上半真实摄影，下半只保留一个符号 |
 | 核心约束 | 3:4 画幅，上下严格各半；不重绘原图主体；符号必须能追溯到照片结构 |
 | 使用门槛 | 可上传参考图片并生成/编辑图像的工具；必要时用排版工具拼版 |
-| 当前验证 | 已编写；有构图与推导示意，真实照片输入—输出待实测 |
+| 当前验证 | 已完成一份真实照片的手工拼版示例；图像生成模型待实测 |
 | 记录日期 | 2026-11-20 |
 
-[可直接复制的提示词](photo-rubbing-poster/references/prompt.md) · [Skill 工作流](photo-rubbing-poster/SKILL.md) · [案例：窗边的杯子](photo-rubbing-poster/references/example.md)
+[拓印图形提示词](photo-rubbing-poster/references/prompt.md) · [照片提炼成符号提示词](photo-rubbing-poster/references/photo-to-symbol-prompt.md) · [Skill 工作流](photo-rubbing-poster/SKILL.md) · [实拍案例：青花盘沿](photo-rubbing-poster/references/kraak-rim-example.md) · [构图示意：窗边的杯子](photo-rubbing-poster/references/example.md)
 
 ## 和 Photo Abstract Editorial 的区别
 
@@ -20,4 +20,4 @@
 
 ## 来源与案例边界
 
-这是按 Sylan 在 Photo2Memory 的创作需求整理的新增方法，非第三方项目的转载。案例示意是本仓库制作的结构图，不是实拍，也不是生成模型的实测成品。实测时配对记录可公开的原片与成品，并注明工具和哪些部分经过手工拼版。
+这是按 Sylan 在 Photo2Memory 的创作需求整理的新增方法，非第三方项目的转载。杯子案例是构图示意。青花盘沿案例用真实照片做了手工拼版，以验证布局和符号提炼，不代表任何图像生成模型的实测结果。
