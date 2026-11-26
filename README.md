@@ -11,7 +11,7 @@ Photo2Memory 收集并验证以真实照片为输入的 AI 创作 Skill，帮助
 ## 先选一条路径
 
 - **想开始创作**：从下表选择一种形式，进入 Skill 卡查看使用条件和原始项目或提示词。
-- **想判断是否适合自己**：先看卡片的输入、输出、案例和验证状态；5 项外部方法已完成来源核验，新增照片拓印海报附构图示意，原片实测待补。
+- **想判断是否适合自己**：先看卡片的输入、输出、案例和验证状态；5 项外部方法已完成来源核验，照片拓印海报提供两版可复制提示词和一份实拍拼版案例。
 - **想贡献实践**：使用 [Skill 卡模板](templates/skill-card.md)，按 [共建说明](CONTRIBUTING.md) 提交输入条件、结果与失败情况。
 
 本仓库不是统一插件包。外部方法按原项目使用；标有「可复制提示词」的卡片可上传照片后直接试用。
@@ -31,7 +31,7 @@ Photo2Memory 收集并验证以真实照片为输入的 AI 创作 Skill，帮助
 | 03 | 抽象视觉 | 一张具有空间和色彩关系的照片 | 原片与抽象记忆面板 | [Photo Abstract Editorial](./skills/photo-abstract-editorial.md) |
 | 04 | 超现实影像 | 旅行、街头或人物纪实照片 | 保留真实关系的超现实场景 | [Reality Restaged](./skills/reality-restaged.md) |
 | 05 | 记忆三联画 | 一张旅行照片 | 所见、事实与余忆组成的纵向三联画 | [Starryear Threefold Memory](./skills/starryear-threefold-memory.md) |
-| 06 | 照片拓印海报 | 一张主体结构清楚的照片 | 上半保留原片，下半重构单一抽象标识 | [Photo Rubbing Poster](./skills/photo-rubbing-poster.md) |
+| 06 | 照片拓印海报 | 一张主体结构清楚的照片 | 上半保留原片，下半重构单一抽象标识 | [Skill](./skills/photo-rubbing-poster.md) · [照片提炼成符号提示词](./skills/photo-rubbing-poster/references/photo-to-symbol-prompt.md) |
 
 完整专题页：[把记忆做成作品](./collections/memory-into-art/README.md)
 
@@ -53,7 +53,7 @@ Photo2Memory 收集并验证以真实照片为输入的 AI 创作 Skill，帮助
 | 已实测 | 已使用自己的照片完成一次输入—输出 |
 | 社群验证 | 已有不同成员使用自己的素材完成并反馈 |
 
-**v0.1** 收录的 5 个外部项目已完成来源核验。新增的照片拓印海报是本仓库整理的提示词方法，附构图示意；真实照片的输入—输出尚待验证。
+**v0.1** 收录的 5 个外部项目已完成来源核验。新增的照片拓印海报是本仓库整理的提示词方法，附真实照片的手工拼版案例，尚未用图像生成模型实测。
 
 ## 来源与授权边界
 
