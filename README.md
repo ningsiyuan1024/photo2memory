@@ -31,7 +31,7 @@ Photo2Memory 收集并验证以真实照片为输入的 AI 创作 Skill，帮助
 | 03 | 抽象视觉 | 一张具有空间和色彩关系的照片 | 原片与抽象记忆面板 | [Photo Abstract Editorial](./skills/photo-abstract-editorial.md) |
 | 04 | 超现实影像 | 旅行、街头或人物纪实照片 | 保留真实关系的超现实场景 | [Reality Restaged](./skills/reality-restaged.md) |
 | 05 | 记忆三联画 | 一张旅行照片 | 所见、事实与余忆组成的纵向三联画 | [Starryear Threefold Memory](./skills/starryear-threefold-memory.md) |
-| 06 | 照片拓印海报 | 一张主体结构清楚的照片 | 上半保留原片，下半重构单一抽象标识 | [Skill](./skills/photo-rubbing-poster.md) · [照片提炼成符号提示词](./skills/photo-rubbing-poster/references/photo-to-symbol-prompt.md) |
+| 06 | 照片拓印海报 | 一张主体结构清楚的照片 | 上半保留原片，下半重构单一抽象标识 | [Skill](./skills/photo-rubbing-poster.md) · [V1 拓印图形](./skills/photo-rubbing-poster/references/prompt.md) · [V2 照片提炼成符号](./skills/photo-rubbing-poster/references/photo-to-symbol-prompt.md) |
 
 完整专题页：[把记忆做成作品](./collections/memory-into-art/README.md)
 

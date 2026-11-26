@@ -12,7 +12,7 @@
 | 当前验证 | 已完成一份真实照片的手工拼版示例；图像生成模型待实测 |
 | 记录日期 | 2026-11-20 |
 
-[拓印图形提示词](photo-rubbing-poster/references/prompt.md) · [照片提炼成符号提示词](photo-rubbing-poster/references/photo-to-symbol-prompt.md) · [Skill 工作流](photo-rubbing-poster/SKILL.md) · [实拍案例：青花盘沿](photo-rubbing-poster/references/kraak-rim-example.md) · [构图示意：窗边的杯子](photo-rubbing-poster/references/example.md)
+[V1 拓印图形](photo-rubbing-poster/references/prompt.md) · [V2 照片提炼成符号](photo-rubbing-poster/references/photo-to-symbol-prompt.md) · [Skill 工作流](photo-rubbing-poster/SKILL.md) · [实拍案例：青花盘沿](photo-rubbing-poster/references/kraak-rim-example.md) · [构图示意：窗边的杯子](photo-rubbing-poster/references/example.md)
 
 ## 和 Photo Abstract Editorial 的区别
 
