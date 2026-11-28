@@ -4,7 +4,7 @@
 
 手机里保存着许多旅行、看展和日常生活的照片。这个专题关注的不是把照片修得更精致，而是重新整理和表达这些记忆，让它们成为可以展示、保存和分享的作品。
 
-## 六种创作路径
+## 七种创作路径
 
 | 创作路径 | 适合处理的内容 | 可以获得的结果 | Skill |
 |---|---|---|---|
@@ -14,11 +14,13 @@
 | 记忆重述 | 旅行、街头或人物纪实照片 | 加入一个不可能元素的超现实场景 | [Reality Restaged](../../skills/reality-restaged.md) |
 | 三层回望 | 一张旅行照片 | 所见、事实与余忆组成的记忆三联画 | [Starryear Threefold Memory](../../skills/starryear-threefold-memory.md) |
 | 结构拓印 | 一张轮廓、结构或姿态鲜明的照片 | 上半摄影、下半符号的 3:4 海报 | [Photo Rubbing Poster](../../skills/photo-rubbing-poster.md) |
+| 地景重构 | 人物、动物或自然照片；也可用插画 | 上半原图、下半河流地景的 3:4 海报 | [让河流长成万物形](../../skills/river-delta-poster.md) |
 
 ## 当前边界
 
 - `v0.1` 收录 5 个项目，只展示来源已经提供的效果和可确认信息。
 - 照片拓印海报提供[两版提示词入口](../../skills/photo-rubbing-poster.md)和[实拍拼版案例](../../skills/photo-rubbing-poster/references/kraak-rim-example.md)，尚未用图像生成模型实测。
+- 地景海报已归档提示词，尚未用图像生成模型实测。
 - `v0.2` 计划使用同一组自己的旅行或看展照片完成横向实测。
 - 实测时同时保留输入和输出，判断标准是能否得到一件可以展示的作品。
 
