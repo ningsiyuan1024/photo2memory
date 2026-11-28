@@ -32,6 +32,7 @@ Photo2Memory 收集并验证以真实照片为输入的 AI 创作 Skill，帮助
 | 04 | 超现实影像 | 旅行、街头或人物纪实照片 | 保留真实关系的超现实场景 | [Reality Restaged](./skills/reality-restaged.md) |
 | 05 | 记忆三联画 | 一张旅行照片 | 所见、事实与余忆组成的纵向三联画 | [Starryear Threefold Memory](./skills/starryear-threefold-memory.md) |
 | 06 | 照片拓印海报 | 一张主体结构清楚的照片 | 上半保留原片，下半重构单一抽象标识 | [Skill](./skills/photo-rubbing-poster.md) · [V1 拓印图形](./skills/photo-rubbing-poster/references/prompt.md) · [V2 照片提炼成符号](./skills/photo-rubbing-poster/references/photo-to-symbol-prompt.md) |
+| 07 | 地景海报 | 人物、动物或自然照片；也可用插画 | 上半保留原图，下半以辫状河流和三角洲重构主体 | [让河流长成万物形](./skills/river-delta-poster.md) |
 
 完整专题页：[把记忆做成作品](./collections/memory-into-art/README.md)
 
@@ -53,7 +54,7 @@ Photo2Memory 收集并验证以真实照片为输入的 AI 创作 Skill，帮助
 | 已实测 | 已使用自己的照片完成一次输入—输出 |
 | 社群验证 | 已有不同成员使用自己的素材完成并反馈 |
 
-**v0.1** 收录的 5 个外部项目已完成来源核验。新增的照片拓印海报是本仓库整理的提示词方法，附真实照片的手工拼版案例，尚未用图像生成模型实测。
+**v0.1** 收录的 5 个外部项目已完成来源核验。新增的照片拓印海报是本仓库整理的提示词方法，附真实照片的手工拼版案例，尚未用图像生成模型实测。地景海报已归档可复制提示词，待实测。
 
 ## 来源与授权边界
 
